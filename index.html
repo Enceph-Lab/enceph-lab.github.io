@@ -1,66 +1,155 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enceph Lab — Cognitive, Physical & World AI Research</title>
+  <title>Enceph Lab — Sustainable, Cognitive & World AI Research</title>
+  <meta name="description" content="Enceph Lab is an independent AI research collective advancing energy-efficient Cognitive AI, Physical AI, and World Models." />
+  
+  <!-- Custom SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'%3E%3Crect width='48' height='48' rx='10' fill='%2309090B'/%3E%3Cpath d='M16 15H33M16 24H29M16 33H33M16 15V33' stroke='%2334D399' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='36' cy='12' r='4' fill='%2310B981'/%3E%3C/svg%3E" />
+
+  <!-- Tailwind CSS & Inter Font -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
-  <div class="max-w-4xl mx-auto px-6 py-20">
-    <!-- Header -->
-    <header class="flex items-center justify-between border-b border-zinc-800 pb-6">
-      <div class="text-xl font-bold tracking-tight">Enceph Lab</div>
-      <nav class="space-x-6 text-sm text-zinc-400">
-        <a href="#research" class="hover:text-white transition">Research</a>
-        <a href="https://github.com/enceph-lab" target="_blank" class="hover:text-white transition">GitHub</a>
-        <a href="https://huggingface.co/enceph-lab" target="_blank" class="hover:text-white transition">Hugging Face</a>
-        <a href="mailto:research@enceph-lab.me" class="hover:text-white transition">Contact</a>
+<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-emerald-500 selection:text-zinc-950 relative overflow-x-hidden">
+  
+  <!-- Subtle Ambient Green/Cyan Glow -->
+  <div class="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-emerald-500/10 blur-[120px] rounded-full"></div>
+
+  <div class="max-w-4xl mx-auto px-6 py-12 sm:py-16 relative z-10">
+    
+    <!-- Header with Custom Enceph Lab SVG Logo -->
+    <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-zinc-800/80 pb-6">
+      <a href="/" class="flex items-center gap-3.5 group">
+        <!-- Custom SVG Icon: Geometric 'E' + Vision Lens + Green Sustainable Loop -->
+        <svg class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="encephGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#34D399" />
+              <stop offset="55%" stop-color="#10B981" />
+              <stop offset="100%" stop-color="#06B6D4" />
+            </linearGradient>
+          </defs>
+          <!-- Outer Vision / Spatial Frame -->
+          <path d="M24 6C13.5 6 5.5 14.5 4 24C5.5 33.5 13.5 42 24 42C34.5 42 42.5 33.5 44 24" stroke="url(#encephGrad)" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Geometric 'E' Architecture -->
+          <path d="M16 15H33M16 24H29M16 33H33M16 15V33" stroke="#F4F4F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Green Energy / Sustainable Leaf Node -->
+          <circle cx="38" cy="12" r="3.5" fill="#10B981"/>
+          <path d="M38 12C38 17 34 20 29 20" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Brand Typography -->
+        <div class="flex flex-col">
+          <span class="text-xl font-bold tracking-tight text-white leading-none">
+            Enceph <span class="text-emerald-400 font-semibold">Lab</span>
+          </span>
+          <span class="text-[10px] tracking-[0.2em] text-zinc-400 uppercase mt-1.5">
+            Sustainable • World AI
+          </span>
+        </div>
+      </a>
+
+      <nav class="flex items-center space-x-6 text-sm text-zinc-400">
+        <a href="#research" class="hover:text-emerald-400 transition">Research</a>
+        <a href="#mission" class="hover:text-emerald-400 transition">Green AI</a>
+        <a href="https://github.com/enceph-lab" target="_blank" rel="noopener" class="hover:text-emerald-400 transition">GitHub</a>
+        <a href="https://huggingface.co/enceph-lab" target="_blank" rel="noopener" class="hover:text-emerald-400 transition">Hugging Face</a>
+        <a href="mailto:research@enceph-lab.me" class="hover:text-emerald-400 transition">Contact</a>
       </nav>
     </header>
 
-    <!-- Hero -->
-    <main class="py-20">
-      <div class="inline-block px-3 py-1 mb-6 text-xs font-medium text-indigo-400 bg-indigo-950/50 border border-indigo-800/50 rounded-full">
-        Independent AI Research Collective
+    <!-- Hero Section -->
+    <main class="py-16 sm:py-24">
+      <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 text-xs font-medium text-emerald-400 bg-emerald-950/40 border border-emerald-800/50 rounded-full">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        Independent Frontier AI Research Lab
       </div>
-      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
-        Advancing Cognitive, Physical, and World Intelligence.
+      
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.15] mb-6 text-white">
+        Advancing Sustainable <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Cognitive, Physical & World</span> Intelligence.
       </h1>
-      <p class="text-lg text-zinc-400 max-w-2xl leading-relaxed mb-10">
-        Enceph Lab is a research-driven lab focused on building foundational reasoning systems, embodied spatial perception, and predictive world models.
+      
+      <p class="text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed mb-10">
+        Enceph Lab builds energy-efficient reasoning architectures, embodied spatial perception systems, and predictive world models—engineered for real-world capability without environmental compromise.
       </p>
-      <div class="flex flex-wrap gap-4">
-        <a href="https://github.com/enceph-lab" target="_blank" class="px-5 py-2.5 bg-white text-zinc-950 font-medium text-sm rounded-lg hover:bg-zinc-200 transition">
-          Explore GitHub
+      
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="https://github.com/enceph-lab" target="_blank" rel="noopener" class="px-5 py-2.5 bg-emerald-500 text-zinc-950 font-semibold text-sm rounded-lg hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/10">
+          Explore GitHub Org
         </a>
-        <a href="mailto:research@enceph-lab.me" class="px-5 py-2.5 bg-zinc-900 text-zinc-200 border border-zinc-800 font-medium text-sm rounded-lg hover:border-zinc-700 transition">
+        <a href="mailto:research@enceph-lab.me" class="px-5 py-2.5 bg-zinc-900/90 text-zinc-200 border border-zinc-800 font-medium text-sm rounded-lg hover:border-emerald-500/50 hover:text-white transition">
           research@enceph-lab.me
         </a>
       </div>
     </main>
 
-    <!-- Pillars -->
-    <section id="research" class="grid sm:grid-cols-3 gap-6 border-t border-zinc-800 pt-14">
-      <div class="p-5 rounded-xl bg-zinc-900/50 border border-zinc-800/80">
-        <h3 class="font-semibold text-white mb-2">Cognitive AI</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed">Efficient reasoning architectures, autonomous agents, and domain-specific foundation models.</p>
+    <!-- Core Research Pillars -->
+    <section id="research" class="border-t border-zinc-800/80 pt-14">
+      <div class="mb-8">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400 mb-2">Core Research Pillars</h2>
+        <p class="text-xl font-semibold text-white">Foundations for Embodied & Eco-Conscious Intelligence</p>
       </div>
-      <div class="p-5 rounded-xl bg-zinc-900/50 border border-zinc-800/80">
-        <h3 class="font-semibold text-white mb-2">Physical AI</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed">Embodied intelligence, 3D spatial perception, and real-world robotic control systems.</p>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
+          <div class="text-emerald-400 font-mono text-xs mb-3">01 / COGNITIVE</div>
+          <h3 class="font-semibold text-white mb-2">Cognitive AI</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Low-compute reasoning architectures, structured planning agents, and efficient foundation models.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
+          <div class="text-emerald-400 font-mono text-xs mb-3">02 / PHYSICAL</div>
+          <h3 class="font-semibold text-white mb-2">Physical AI</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Embodied intelligence, 3D spatial perception, and edge-deployed robotic control systems.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
+          <div class="text-emerald-400 font-mono text-xs mb-3">03 / WORLD</div>
+          <h3 class="font-semibold text-white mb-2">World AI</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Predictive world models, physics-aware simulation, and spatio-temporal environment dynamics.
+          </p>
+        </div>
       </div>
-      <div class="p-5 rounded-xl bg-zinc-900/50 border border-zinc-800/80">
-        <h3 class="font-semibold text-white mb-2">World AI</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed">Predictive world models, physical simulation, and spatio-temporal environment dynamics.</p>
+    </section>
+
+    <!-- Green AI Commitment Banner -->
+    <section id="mission" class="mt-14 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-950/30 via-zinc-900/50 to-zinc-950 border border-emerald-800/30">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div>
+          <h3 class="text-base font-semibold text-emerald-300 mb-1.5">Commitment to Green & Non-Polluting AI</h3>
+          <p class="text-sm text-zinc-400 max-w-xl leading-relaxed">
+            Every model and benchmark at Enceph Lab is designed with strict compute-efficiency and carbon-awareness—proving frontier performance does not require wasteful energy consumption.
+          </p>
+        </div>
+        <div class="shrink-0 text-xs font-mono text-emerald-400/80 bg-zinc-950/80 px-3.5 py-2 rounded-lg border border-emerald-800/40">
+          EFFICIENCY • FIRST
+        </div>
       </div>
     </section>
 
     <!-- Footer -->
-    <footer class="mt-20 pt-8 border-t border-zinc-900 text-xs text-zinc-500 flex justify-between">
-      <span>© 2026 Enceph Lab. All rights reserved.</span>
-      <span>enceph-lab.me</span>
+    <footer class="mt-20 pt-8 border-t border-zinc-900 text-xs text-zinc-500 flex flex-col sm:flex-row gap-4 justify-between items-center">
+      <span>© 2026 Enceph Lab. Open Research & Sustainable Intelligence.</span>
+      <div class="flex items-center gap-4">
+        <a href="mailto:research@enceph-lab.me" class="hover:text-zinc-300 transition">research@enceph-lab.me</a>
+        <span>•</span>
+        <span>enceph-lab.me</span>
+      </div>
     </footer>
+
   </div>
 </body>
 </html>
