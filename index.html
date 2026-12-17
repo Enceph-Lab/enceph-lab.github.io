@@ -1,155 +1,289 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enceph Lab — Sustainable, Cognitive & World AI Research</title>
-  <meta name="description" content="Enceph Lab is an independent AI research collective advancing energy-efficient Cognitive AI, Physical AI, and World Models." />
-  
-  <!-- Custom SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'%3E%3Crect width='48' height='48' rx='10' fill='%2309090B'/%3E%3Cpath d='M16 15H33M16 24H29M16 33H33M16 15V33' stroke='%2334D399' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='36' cy='12' r='4' fill='%2310B981'/%3E%3C/svg%3E" />
-
-  <!-- Tailwind CSS & Inter Font -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enceph Lab — Frontier AI Research Lab</title>
+  <meta name="description" content="Enceph Lab is an independent frontier AI research lab working across fintech, multimodal learning, world models and computer vision, for everyone.">
+  <link rel="canonical" href="https://enceph-lab.me/">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enceph Lab">
+  <meta property="og:title" content="Enceph Lab — Frontier AI Research Lab">
+  <meta property="og:description" content="Frontier AI research across fintech, multimodal learning, world models and computer vision. An independent lab.">
+  <meta property="og:url" content="https://enceph-lab.me/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Enceph Lab","description":"Independent frontier AI research lab working across fintech, multimodal learning, world models and computer vision.","url":"https://enceph-lab.me/","logo":"https://enceph-lab.me/assets/img/logo-mark.svg","email":"research@enceph-lab.me","sameAs":["https://github.com/enceph-lab","https://huggingface.co/enceph-lab"]}
+  </script>
 </head>
-<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-emerald-500 selection:text-zinc-950 relative overflow-x-hidden">
-  
-  <!-- Subtle Ambient Green/Cyan Glow -->
-  <div class="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-emerald-500/10 blur-[120px] rounded-full"></div>
-
-  <div class="max-w-4xl mx-auto px-6 py-12 sm:py-16 relative z-10">
-    
-    <!-- Header with Custom Enceph Lab SVG Logo -->
-    <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-zinc-800/80 pb-6">
-      <a href="/" class="flex items-center gap-3.5 group">
-        <!-- Custom SVG Icon: Geometric 'E' + Vision Lens + Green Sustainable Loop -->
-        <svg class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="encephGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#34D399" />
-              <stop offset="55%" stop-color="#10B981" />
-              <stop offset="100%" stop-color="#06B6D4" />
-            </linearGradient>
-          </defs>
-          <!-- Outer Vision / Spatial Frame -->
-          <path d="M24 6C13.5 6 5.5 14.5 4 24C5.5 33.5 13.5 42 24 42C34.5 42 42.5 33.5 44 24" stroke="url(#encephGrad)" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Geometric 'E' Architecture -->
-          <path d="M16 15H33M16 24H29M16 33H33M16 15V33" stroke="#F4F4F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- Green Energy / Sustainable Leaf Node -->
-          <circle cx="38" cy="12" r="3.5" fill="#10B981"/>
-          <path d="M38 12C38 17 34 20 29 20" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-
-        <!-- Brand Typography -->
-        <div class="flex flex-col">
-          <span class="text-xl font-bold tracking-tight text-white leading-none">
-            Enceph <span class="text-emerald-400 font-semibold">Lab</span>
-          </span>
-          <span class="text-[10px] tracking-[0.2em] text-zinc-400 uppercase mt-1.5">
-            Sustainable • World AI
-          </span>
-        </div>
-      </a>
-
-      <nav class="flex items-center space-x-6 text-sm text-zinc-400">
-        <a href="#research" class="hover:text-emerald-400 transition">Research</a>
-        <a href="#mission" class="hover:text-emerald-400 transition">Green AI</a>
-        <a href="https://github.com/enceph-lab" target="_blank" rel="noopener" class="hover:text-emerald-400 transition">GitHub</a>
-        <a href="https://huggingface.co/enceph-lab" target="_blank" rel="noopener" class="hover:text-emerald-400 transition">Hugging Face</a>
-        <a href="mailto:research@enceph-lab.me" class="hover:text-emerald-400 transition">Contact</a>
-      </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <main class="py-16 sm:py-24">
-      <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 text-xs font-medium text-emerald-400 bg-emerald-950/40 border border-emerald-800/50 rounded-full">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-        Independent Frontier AI Research Lab
-      </div>
-      
-      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.15] mb-6 text-white">
-        Advancing Sustainable <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Cognitive, Physical & World</span> Intelligence.
-      </h1>
-      
-      <p class="text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed mb-10">
-        Enceph Lab builds energy-efficient reasoning architectures, embodied spatial perception systems, and predictive world models—engineered for real-world capability without environmental compromise.
-      </p>
-      
-      <div class="flex flex-wrap items-center gap-4">
-        <a href="https://github.com/enceph-lab" target="_blank" rel="noopener" class="px-5 py-2.5 bg-emerald-500 text-zinc-950 font-semibold text-sm rounded-lg hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/10">
-          Explore GitHub Org
-        </a>
-        <a href="mailto:research@enceph-lab.me" class="px-5 py-2.5 bg-zinc-900/90 text-zinc-200 border border-zinc-800 font-medium text-sm rounded-lg hover:border-emerald-500/50 hover:text-white transition">
-          research@enceph-lab.me
-        </a>
-      </div>
-    </main>
-
-    <!-- Core Research Pillars -->
-    <section id="research" class="border-t border-zinc-800/80 pt-14">
-      <div class="mb-8">
-        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400 mb-2">Core Research Pillars</h2>
-        <p class="text-xl font-semibold text-white">Foundations for Embodied & Eco-Conscious Intelligence</p>
-      </div>
-
-      <div class="grid sm:grid-cols-3 gap-6">
-        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
-          <div class="text-emerald-400 font-mono text-xs mb-3">01 / COGNITIVE</div>
-          <h3 class="font-semibold text-white mb-2">Cognitive AI</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Low-compute reasoning architectures, structured planning agents, and efficient foundation models.
-          </p>
-        </div>
-
-        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
-          <div class="text-emerald-400 font-mono text-xs mb-3">02 / PHYSICAL</div>
-          <h3 class="font-semibold text-white mb-2">Physical AI</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Embodied intelligence, 3D spatial perception, and edge-deployed robotic control systems.
-          </p>
-        </div>
-
-        <div class="p-6 rounded-xl bg-zinc-900/40 border border-zinc-800/80 hover:border-emerald-500/40 transition">
-          <div class="text-emerald-400 font-mono text-xs mb-3">03 / WORLD</div>
-          <h3 class="font-semibold text-white mb-2">World AI</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Predictive world models, physics-aware simulation, and spatio-temporal environment dynamics.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Green AI Commitment Banner -->
-    <section id="mission" class="mt-14 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-950/30 via-zinc-900/50 to-zinc-950 border border-emerald-800/30">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-        <div>
-          <h3 class="text-base font-semibold text-emerald-300 mb-1.5">Commitment to Green & Non-Polluting AI</h3>
-          <p class="text-sm text-zinc-400 max-w-xl leading-relaxed">
-            Every model and benchmark at Enceph Lab is designed with strict compute-efficiency and carbon-awareness—proving frontier performance does not require wasteful energy consumption.
-          </p>
-        </div>
-        <div class="shrink-0 text-xs font-mono text-emerald-400/80 bg-zinc-950/80 px-3.5 py-2 rounded-lg border border-emerald-800/40">
-          EFFICIENCY • FIRST
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="mt-20 pt-8 border-t border-zinc-900 text-xs text-zinc-500 flex flex-col sm:flex-row gap-4 justify-between items-center">
-      <span>© 2026 Enceph Lab. Open Research & Sustainable Intelligence.</span>
-      <div class="flex items-center gap-4">
-        <a href="mailto:research@enceph-lab.me" class="hover:text-zinc-300 transition">research@enceph-lab.me</a>
-        <span>•</span>
-        <span>enceph-lab.me</span>
-      </div>
-    </footer>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Enceph Lab — home">
+      <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+      <span><span class="brand-name">Enceph <em>Lab</em></span><span class="brand-tag">Frontier AI Research</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Primary">
+      <a href="/#focus">Focus</a>
+      <a href="/#products">Products</a>
+      <a href="/#research">Research</a>
+      <a href="/privacy/">Privacy</a>
+      <a class="nav-cta" href="mailto:research@enceph-lab.me">Contact</a>
+    </nav>
   </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>Independent frontier AI research lab</span>
+        <h1 class="display">Frontier AI research, <span class="grad">built for everyone.</span></h1>
+        <p class="lead">Enceph Lab designs AI algorithms and software across fintech, multimodal learning, world models and computer vision.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#products">Explore products <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg></a>
+          <a class="btn btn-secondary" href="mailto:research@enceph-lab.me"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-mail"/></svg>Contact the lab</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%"><stop class="stop-a" offset="0"/><stop class="stop-b" offset="1"/></radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="150" fill="url(#heroGlow)"/>
+            <circle class="ring ring-dash" cx="200" cy="200" r="175"/>
+            <circle class="ring" cx="200" cy="200" r="120"/>
+            <circle class="ring" cx="200" cy="200" r="72"/>
+            <polygon class="link" points="200,25 375,200 200,375 25,200"/>
+            <g class="mark"><use href="/assets/img/icons.svg#logo" x="152" y="152" width="96" height="96"/></g>
+            <circle class="node" cx="200" cy="25" r="9"/><circle class="node-core" cx="200" cy="25" r="3.5"/>
+            <circle class="node" cx="375" cy="200" r="9"/><circle class="node-core" cx="375" cy="200" r="3.5"/>
+            <circle class="node" cx="200" cy="375" r="9"/><circle class="node-core" cx="200" cy="375" r="3.5"/>
+            <circle class="node" cx="25" cy="200" r="9"/><circle class="node-core" cx="25" cy="200" r="3.5"/>
+          </svg>
+        </div>
+        <ul class="legend">
+          <li>Fintech AI</li>
+          <li>Multimodal AI</li>
+          <li>World models</li>
+          <li>Computer vision</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Focus areas -->
+  <section id="focus" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Focus areas</p>
+        <h2>Where the lab works</h2>
+        <p>Four core research areas, with a research assistant and efficient models alongside.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-chart"/></svg></span>
+          <h3>Fintech AI</h3>
+          <p>Applying AI and quantitative methods to financial analysis, risk and decision-making.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-layers"/></svg></span>
+          <h3>Multimodal AI</h3>
+          <p>Models that understand and generate across text, audio, images and video.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-globe"/></svg></span>
+          <h3>World models</h3>
+          <p>Models that learn how environments and systems evolve, for prediction, simulation and planning.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-eye"/></svg></span>
+          <h3>Computer vision</h3>
+          <p>Visual understanding and pattern recognition in images and video.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-search"/></svg></span>
+          <h3>Research assistant</h3>
+          <p>AI assistance for research and analysis, as part of the Enceph AI ecosystem.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-chip"/></svg></span>
+          <h3>Efficient AI</h3>
+          <p>Compact models and algorithms designed to run efficiently.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Products</p>
+        <h2>What we are building</h2>
+        <p>One product is nearly ready. The others are in development and are labelled as such.</p>
+      </div>
+
+      <article class="featured">
+        <div>
+          <span class="badge badge-soon">Coming soon &middot; Microsoft Store</span>
+          <h3>Enceph CFD Guard</h3>
+          <p>A read-only risk, margin-survival and position-size calculator for MetaTrader 5 accounts, for Windows. It shows how much loss your positions can take before margin call, stop-out or wipeout.</p>
+          <ul class="checks">
+            <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"/></svg>Margin-call, stop-out and wipeout levels for your open orders</li>
+            <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"/></svg>Trade and lot planner with a survival check</li>
+            <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"/></svg>Read-only: it never places or changes an order</li>
+          </ul>
+          <a class="text-link" href="/enceph-cfd-guard/">View Enceph CFD Guard <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg></a>
+        </div>
+        <figure class="frame">
+          <div class="frame-window">
+            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Enceph CFD Guard &middot; sample data</span></div>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="/assets/img/cfd-guard/planner-dark.png">
+              <img src="/assets/img/cfd-guard/planner-light.png" width="1306" height="843" alt="Enceph CFD Guard trade planner showing margin-call, stop-out and wipeout price levels for a fictional sample account" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </figure>
+      </article>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-top">
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-wave"/></svg></span>
+            <span class="badge badge-dev">In development</span>
+          </div>
+          <h3>Enceph BGM Studio</h3>
+          <p>Background music generation, built on our multimodal LLM research.</p>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-layers"/></svg></span>
+            <span class="badge badge-dev">In development</span>
+          </div>
+          <h3>Enceph AI Ecosystem</h3>
+          <p>An ecosystem of AI tools that brings the lab's research together.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Research directions</p>
+        <h2>Active areas of study</h2>
+      </div>
+      <ol class="rows">
+        <li><span class="num">01</span><div><strong>AI for finance</strong><span>Quantitative and AI-based methods for financial analysis and risk.</span></div></li>
+        <li><span class="num">02</span><div><strong>Multimodal learning</strong><span>Models that combine text, audio, images and video.</span></div></li>
+        <li><span class="num">03</span><div><strong>Generative models</strong><span>Models that create audio, images and video.</span></div></li>
+        <li><span class="num">04</span><div><strong>World models</strong><span>Learning models of how environments evolve, for prediction, simulation and planning.</span></div></li>
+        <li><span class="num">05</span><div><strong>Computer vision and pattern recognition</strong><span>Recognising, detecting and understanding what is in images and video.</span></div></li>
+        <li><span class="num">06</span><div><strong>Efficient models</strong><span>Compact models and algorithms designed to run efficiently.</span></div></li>
+      </ol>
+      <p class="footnote">These are research directions, not finished results. We share work when it is ready.</p>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Principles</p>
+        <h2>How we build</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-bolt"/></svg></span>
+          <h3>Practical and efficient</h3>
+          <p>We favour approaches that are useful in practice and efficient in how they run.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-shield"/></svg></span>
+          <h3>Private by design</h3>
+          <p>We build software that respects your data. Enceph CFD Guard, for example, makes no network connections and keeps your data on your PC.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"/></svg></span>
+          <h3>Honest about status</h3>
+          <p>Work in progress is labelled as in development or as research. We do not present plans as finished products.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>Talk to the lab</h2>
+          <p>Questions about our products or research? Write to us and we will reply.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:research@enceph-lab.me"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-mail"/></svg>research@enceph-lab.me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <a class="brand" href="/" aria-label="Enceph Lab — home">
+          <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+          <span><span class="brand-name">Enceph <em>Lab</em></span></span>
+        </a>
+        <p>An independent frontier AI research lab working across fintech, multimodal learning, world models and computer vision.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/enceph-cfd-guard/">Enceph CFD Guard</a></li>
+          <li><span class="soft">Enceph BGM Studio &middot; in development</span></li>
+          <li><span class="soft">Enceph AI Ecosystem &middot; in development</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy overview</a></li>
+          <li><a href="/enceph-cfd-guard/privacy/">CFD Guard privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="mailto:research@enceph-lab.me">research@enceph-lab.me</a></li>
+          <li><a href="https://github.com/enceph-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://huggingface.co/enceph-lab" target="_blank" rel="noopener noreferrer">Hugging Face</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 Enceph Lab. All rights reserved.</p>
+      <p>Enceph Lab's financial tools are for educational and analytical purposes only and do not constitute financial, investment, or brokerage advice.</p>
+      <p>MetaTrader 5 is a trademark of MetaQuotes Ltd. Enceph CFD Guard is an independent product and is not affiliated with, endorsed by, or sponsored by MetaQuotes Ltd.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js"></script>
 </body>
 </html>
