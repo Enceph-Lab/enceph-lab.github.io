@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enceph CFD Guard — Read-only Risk &amp; Margin-Survival Calculator | Enceph Lab</title>
+  <meta name="description" content="Enceph CFD Guard is a read-only Windows app that shows margin-call, stop-out and wipeout levels, per-order loss limits and position sizing for MetaTrader 5 accounts. No network, no passwords.">
+  <link rel="canonical" href="https://enceph-lab.me/enceph-cfd-guard/">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enceph Lab">
+  <meta property="og:title" content="Enceph CFD Guard — Read-only Risk &amp; Margin-Survival Calculator">
+  <meta property="og:description" content="See margin-call, stop-out and wipeout levels and position sizing for MetaTrader 5 accounts. Read-only, local, no network.">
+  <meta property="og:url" content="https://enceph-lab.me/enceph-cfd-guard/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Enceph Lab — home">
+      <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+      <span><span class="brand-name">Enceph <em>Lab</em></span><span class="brand-tag">Frontier AI Research</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Primary">
+      <a href="/#focus">Focus</a>
+      <a href="/#products">Products</a>
+      <a href="/#research">Research</a>
+      <a href="/privacy/">Privacy</a>
+      <a class="nav-cta" href="mailto:research@enceph-lab.me">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Enceph Lab</a></li>
+          <li><a href="/#products">Products</a></li>
+          <li aria-current="page">Enceph CFD Guard</li>
+        </ol>
+      </nav>
+
+      <span class="eyebrow"><span class="dot"></span>Coming soon to Microsoft Store</span>
+      <!-- When the Store listing is live, add a button next to the two below and change the badge above:
+           <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NSJNKJ4BBP2">Get it from Microsoft Store</a> -->
+      <h1 class="display">Enceph <span class="grad">CFD Guard</span></h1>
+      <p class="lead">A read-only risk, margin-survival and position-size calculator for MetaTrader 5 accounts. See how much loss your open positions can take before margin call, stop-out or wipeout, and how large a new trade can be. It runs on your own Windows PC and never touches your orders.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#setup">Live data setup <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="/enceph-cfd-guard/privacy/">Privacy policy</a>
+      </div>
+
+      <div class="facts">
+        <div><strong>Read-only</strong><span>Never places or changes orders</span></div>
+        <div><strong>Local only</strong><span>No network connections</span></div>
+        <div><strong>Windows 10 &amp; 11</strong><span>x64 and ARM64</span></div>
+        <div><strong>USD accounts</strong><span>Calculations assume USD</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero screenshot -->
+  <section class="screens">
+    <div class="container">
+      <figure class="frame">
+        <div class="frame-window">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Enceph CFD Guard &middot; sample data</span></div>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/assets/img/cfd-guard/planner-dark.png">
+            <img src="/assets/img/cfd-guard/planner-light.png" width="1306" height="843" alt="Enceph CFD Guard trade planner showing margin-call, stop-out and wipeout price levels for a fictional sample account" decoding="async">
+          </picture>
+        </div>
+        <figcaption>Trade planner: the price and the maximum total loss at each account level, for a fictional sample account.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">What it shows</p>
+        <h2>Six views of the same account</h2>
+        <p>Every figure is calculated from your own account data, on your own PC.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-monitor"/></svg></span>
+          <h3>Account &amp; positions</h3>
+          <p>Balance, equity, free and used margin, margin level, and the loss your account can take before stop-out.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-shield"/></svg></span>
+          <h3>Levels &amp; scenarios</h3>
+          <p>Per-order loss limits, margin-call, stop-out and wipeout prices, and a scenario simulator for equal losses across open orders.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-calc"/></svg></span>
+          <h3>Trade &amp; lot planning</h3>
+          <p>Trade survival calculator, loss or profit amount to price, reverse lot sizing, and a grid / DCA simulator.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-chart"/></svg></span>
+          <h3>Performance &amp; sessions</h3>
+          <p>Hourly to monthly statistics, a session breakdown, and countdowns for major market sessions.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-sliders"/></svg></span>
+          <h3>Limits &amp; warnings</h3>
+          <p>Daily loss limit, spread monitor, and an offline countdown to high-impact news events.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-bolt"/></svg></span>
+          <h3>Quick stress test</h3>
+          <p>See how a chosen price move would change equity and margin level. Light and dark themes are included.</p>
+        </article>
+      </div>
+
+      <div class="grid grid-2 gallery">
+        <figure class="frame">
+          <div class="frame-window">
+            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Live Risk &amp; Zones</span></div>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="/assets/img/cfd-guard/live-risk-dark.png">
+              <img src="/assets/img/cfd-guard/live-risk-light.png" width="1306" height="843" alt="Enceph CFD Guard live risk view showing total loss needed to reach margin call, stop-out and wipeout for a fictional sample account" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>Live risk: the total loss of all open orders needed to reach each account level (sample data).</figcaption>
+        </figure>
+        <figure class="frame">
+          <div class="frame-window">
+            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Risk Guardrails</span></div>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="/assets/img/cfd-guard/guardrails-dark.png">
+              <img src="/assets/img/cfd-guard/guardrails-light.png" width="1306" height="843" alt="Enceph CFD Guard risk guardrails view with daily loss limit and broker server-time settings" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>Guardrails: a daily loss limit and the broker server-time rule (sample data).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">How it works</p>
+        <h2>Data flows one way, on your PC</h2>
+        <p>The app reads from your terminal through a small read-only expert advisor and a local pipe. Nothing is sent to a server.</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item"><strong>MetaTrader 5</strong><span>Your terminal, already running</span></div>
+        <svg class="flow-arrow" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg>
+        <div class="flow-item"><strong>MT5RiskSync</strong><span>Read-only expert advisor</span></div>
+        <svg class="flow-arrow" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg>
+        <div class="flow-item"><strong>Local named pipe</strong><span>Same PC only</span></div>
+        <svg class="flow-arrow" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow"/></svg>
+        <div class="flow-item is-ours"><strong>Enceph CFD Guard</strong><span>Calculates and displays</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Setup -->
+  <section id="setup" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Live data setup</p>
+        <h2>Connect your terminal (one time)</h2>
+        <p>Live figures need the companion expert advisor, <code>MT5RiskSync</code>, in your own MetaTrader 5 terminal. It only reads account data and writes it to a local pipe. It never sends orders.</p>
+      </div>
+      <ol class="steps">
+        <li><div><strong>Get it from Microsoft Store.</strong> Enceph CFD Guard and its companion expert advisor are distributed together, only through Microsoft Store. This website offers no downloads.</div></li>
+        <li><div><strong>Attach the expert advisor to a chart.</strong> Follow the in-app guide to add <code>MT5RiskSync</code> to MetaTrader 5, then drag it onto any chart and tick <em>Allow DLL imports</em> in its properties. It uses four standard functions from <code>kernel32.dll</code> only to write to the local pipe. Auto-trading is not required.</div></li>
+        <li><div><strong>Open Enceph CFD Guard.</strong> It finds the pipe by itself and shows <em>MT5 Connected</em>. No login, server or password is ever asked for.</div></li>
+      </ol>
+      <div class="notice">
+        <p><strong>Distribution.</strong> Enceph CFD Guard is available only from Microsoft Store. Installers, the expert advisor and source code are not offered on this website.</p>
+      </div>
+      <p class="footnote">Without MetaTrader 5 you can still explore every screen with the built-in sample-data mode.</p>
+    </div>
+  </section>
+
+  <!-- Requirements & principles -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Safety &amp; privacy</p>
+        <h2>Built to look, never to touch</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-eye"/></svg></span>
+          <h3>Read-only</h3>
+          <p>It never places, modifies or closes orders, and never changes terminal settings.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-lock"/></svg></span>
+          <h3>Private</h3>
+          <p>No network connections, no accounts, no analytics. Account data stays in memory and no password is ever requested. <a href="/enceph-cfd-guard/privacy/">Read the privacy policy.</a></p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-clock"/></svg></span>
+          <h3>Analytical</h3>
+          <p>Quantitative risk and position calculations for educational and analytical purposes only.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Questions</p>
+        <h2>Frequently asked</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does it place or change trades?</summary>
+          <div class="answer"><p>No. The app is read-only, and so is its companion expert advisor: neither sends, modifies or closes orders, and neither changes terminal settings.</p></div>
+        </details>
+        <details>
+          <summary>Where can I get it?</summary>
+          <div class="answer"><p>Only from Microsoft Store. Enceph CFD Guard, its companion expert advisor and its source code are not offered for download on this website.</p></div>
+        </details>
+        <details>
+          <summary>Does it need an internet connection?</summary>
+          <div class="answer"><p>No. It makes no network connections. Live figures come from your own MetaTrader 5 terminal on the same PC through a local pipe, and the news countdown uses a calendar bundled with the app.</p></div>
+        </details>
+        <details>
+          <summary>Why does the expert advisor need "Allow DLL imports"?</summary>
+          <div class="answer"><p>To write to the local named pipe it imports four standard functions from <code>kernel32.dll</code> (CreateFileW, WriteFile, CloseHandle and GetLastError) and nothing else.</p></div>
+        </details>
+        <details>
+          <summary>Which account currency does it support?</summary>
+          <div class="answer"><p>Calculations assume a USD account. If your account currency is different, the figures are not converted and the app shows a warning.</p></div>
+        </details>
+        <details>
+          <summary>What if MetaTrader 5 is not running?</summary>
+          <div class="answer"><p>The app shows an offline screen with a button to open MetaTrader 5. You can also explore every screen with the built-in sample-data mode, which uses a clearly labelled fictional account.</p></div>
+        </details>
+        <details>
+          <summary>What does it store on my PC?</summary>
+          <div class="answer"><p>Only your preferences, such as theme and the daily loss limit you typed in. Account numbers, balances and trade data are not written to disk. See the <a href="/enceph-cfd-guard/privacy/">privacy policy</a>.</p></div>
+        </details>
+        <details>
+          <summary>Is this financial advice?</summary>
+          <div class="answer"><p>No. It is a calculation and analysis tool for educational and analytical purposes only.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="section">
+    <div class="container">
+      <div class="notice">
+        <p><strong>Disclaimer.</strong> This application is a quantitative risk analysis, margin survival, and position calculation utility for educational/analytical purposes only and does not constitute financial, investment, or brokerage advice.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <a class="brand" href="/" aria-label="Enceph Lab — home">
+          <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+          <span><span class="brand-name">Enceph <em>Lab</em></span></span>
+        </a>
+        <p>An independent frontier AI research lab working across fintech, multimodal learning, world models and computer vision.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/enceph-cfd-guard/">Enceph CFD Guard</a></li>
+          <li><span class="soft">Enceph BGM Studio &middot; in development</span></li>
+          <li><span class="soft">Enceph AI Ecosystem &middot; in development</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy overview</a></li>
+          <li><a href="/enceph-cfd-guard/privacy/">CFD Guard privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="mailto:research@enceph-lab.me">research@enceph-lab.me</a></li>
+          <li><a href="https://github.com/enceph-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://huggingface.co/enceph-lab" target="_blank" rel="noopener noreferrer">Hugging Face</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 Enceph Lab. All rights reserved.</p>
+      <p>Enceph Lab's financial tools are for educational and analytical purposes only and do not constitute financial, investment, or brokerage advice.</p>
+      <p>MetaTrader 5 is a trademark of MetaQuotes Ltd. Enceph CFD Guard is an independent product and is not affiliated with, endorsed by, or sponsored by MetaQuotes Ltd.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

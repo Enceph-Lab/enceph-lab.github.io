@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enceph CFD Guard — Privacy Policy | Enceph Lab</title>
+  <meta name="description" content="Privacy policy for the Enceph CFD Guard Windows application by Enceph Lab. The app collects no personal data and makes no network connections.">
+  <link rel="canonical" href="https://enceph-lab.me/enceph-cfd-guard/privacy/">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enceph Lab">
+  <meta property="og:title" content="Enceph CFD Guard — Privacy Policy">
+  <meta property="og:description" content="The app collects no personal data and makes no network connections.">
+  <meta property="og:url" content="https://enceph-lab.me/enceph-cfd-guard/privacy/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Enceph Lab — home">
+      <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+      <span><span class="brand-name">Enceph <em>Lab</em></span><span class="brand-tag">Frontier AI Research</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Primary">
+      <a href="/#focus">Focus</a>
+      <a href="/#products">Products</a>
+      <a href="/#research">Research</a>
+      <a href="/privacy/">Privacy</a>
+      <a class="nav-cta" href="mailto:research@enceph-lab.me">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <div class="page-head">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Enceph Lab</a></li>
+          <li><a href="/enceph-cfd-guard/">Enceph CFD Guard</a></li>
+          <li aria-current="page">Privacy policy</li>
+        </ol>
+      </nav>
+      <h1>Enceph CFD Guard — Privacy Policy</h1>
+      <p class="meta">Publisher: Enceph Lab &middot; Effective date: 17 December 2026</p>
+    </div>
+
+    <div class="prose">
+      <div class="notice">
+        <p><strong>In short:</strong> Enceph CFD Guard does not collect, transmit or sell any personal data. It makes no network connections, contains no ads or analytics, and never asks for or stores any password. Everything it calculates stays on your own PC.</p>
+      </div>
+
+      <h2>1. Scope</h2>
+      <p>This policy describes the <strong>Enceph CFD Guard</strong> Windows application. For the enceph-lab.me website, see the <a href="/privacy/">privacy overview</a>.</p>
+
+      <h2>2. What the app does</h2>
+      <p>Enceph CFD Guard is a read-only risk analysis, margin survival and position-size calculator for MetaTrader 5 accounts. To show you live figures it reads your own account and position information from the MetaTrader 5 terminal running on the same PC, through the companion <code>MT5RiskSync</code> expert advisor and a local Windows named pipe (<code>\\.\pipe\MT5RiskSync</code>). The app never places, modifies or closes orders and never changes any terminal setting.</p>
+
+      <h2>3. Data the app handles</h2>
+      <ul>
+        <li><strong>Account and trading data</strong> (balance, equity, margin, open positions, deal history, symbol specifications and prices) are received from your terminal and kept <strong>in memory only</strong>. They are not written to disk and are not sent anywhere. Closing the app discards them.</li>
+        <li><strong>No credentials.</strong> The app never asks for, receives, stores or transmits your MetaTrader 5 login, password or broker details.</li>
+        <li><strong>No identifiers.</strong> The app does not collect your name, email address, location, device identifiers or advertising identifiers.</li>
+      </ul>
+
+      <h2>4. Files stored on your PC</h2>
+      <p>The app keeps a few small files in <code>%LOCALAPPDATA%\EncephCFDGuard</code> (for the Microsoft Store version, Windows may keep this folder in the app's private package storage):</p>
+      <ul>
+        <li><code>settings.json</code> — your preferences only: theme, music on/off, daily loss limit you typed in, server-time rule, visible and custom market sessions, stress-test points, and window size. It never contains account numbers, balances or trade data.</li>
+        <li><code>crash.log</code> — a local technical error log, written only if the app hits an unexpected error. It is never sent anywhere.</li>
+        <li><code>calendar.json</code> — optional; only present if you create it to add your own news-calendar events.</li>
+      </ul>
+      <p>These files stay on your PC. You can delete them at any time, and uninstalling the app removes its data.</p>
+
+      <h2>5. Network access and sharing</h2>
+      <p>The app makes no internet or network connections and does not request any network capability from Windows. We do not share, sell or disclose any data to third parties, and there are no advertisements, analytics, tracking or in-app purchases. The high-impact news countdown works fully offline from a bundled calendar.</p>
+
+      <h2>6. Microsoft Store</h2>
+      <p>If you obtain the app from the Microsoft Store, Microsoft processes your download and installation under the <a href="https://privacy.microsoft.com/" rel="noopener noreferrer">Microsoft Privacy Statement</a>. That processing is outside the control of Enceph Lab and is not covered by this policy.</p>
+
+      <h2>7. MetaTrader 5 and your broker</h2>
+      <p>MetaTrader 5 is a trademark of MetaQuotes Ltd. Enceph CFD Guard is an independent product and is not affiliated with, endorsed by, or sponsored by MetaQuotes Ltd. Your use of MetaTrader 5 and of your broker is governed by their own terms and privacy policies, not by this one.</p>
+
+      <h2>8. Children</h2>
+      <p>The app is a financial-analysis utility and is not directed at children. We do not knowingly collect any information from anyone.</p>
+
+      <h2>9. Not financial advice</h2>
+      <p>This application is a quantitative risk analysis, margin survival, and position calculation utility for educational/analytical purposes only and does not constitute financial, investment, or brokerage advice.</p>
+
+      <h2>10. Changes to this policy</h2>
+      <p>If the app's data handling ever changes, this page will be updated and the effective date above will change.</p>
+
+      <h2>11. Contact</h2>
+      <p>Enceph Lab &mdash; <a href="mailto:research@enceph-lab.me">research@enceph-lab.me</a> &middot; <a href="https://enceph-lab.me/">enceph-lab.me</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <a class="brand" href="/" aria-label="Enceph Lab — home">
+          <svg class="brand-mark" aria-hidden="true"><use href="/assets/img/icons.svg#logo"/></svg>
+          <span><span class="brand-name">Enceph <em>Lab</em></span></span>
+        </a>
+        <p>An independent frontier AI research lab working across fintech, multimodal learning, world models and computer vision.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/enceph-cfd-guard/">Enceph CFD Guard</a></li>
+          <li><span class="soft">Enceph BGM Studio &middot; in development</span></li>
+          <li><span class="soft">Enceph AI Ecosystem &middot; in development</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy overview</a></li>
+          <li><a href="/enceph-cfd-guard/privacy/">CFD Guard privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="mailto:research@enceph-lab.me">research@enceph-lab.me</a></li>
+          <li><a href="https://github.com/enceph-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://huggingface.co/enceph-lab" target="_blank" rel="noopener noreferrer">Hugging Face</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 Enceph Lab. All rights reserved.</p>
+      <p>Enceph Lab's financial tools are for educational and analytical purposes only and do not constitute financial, investment, or brokerage advice.</p>
+      <p>MetaTrader 5 is a trademark of MetaQuotes Ltd. Enceph CFD Guard is an independent product and is not affiliated with, endorsed by, or sponsored by MetaQuotes Ltd.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
