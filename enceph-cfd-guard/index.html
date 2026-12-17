@@ -93,7 +93,7 @@
     <div class="container">
       <div class="section-head">
         <p class="kicker">What it shows</p>
-        <h2>Six views of the same account</h2>
+        <h2>Seven views of the same account</h2>
         <p>Every figure is calculated from your own account data, on your own PC.</p>
       </div>
       <div class="grid grid-3">
@@ -116,6 +116,11 @@
           <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-chart"/></svg></span>
           <h3>Performance &amp; sessions</h3>
           <p>Hourly to monthly statistics, a session breakdown, and countdowns for major market sessions.</p>
+        </article>
+        <article class="card">
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-layers"/></svg></span>
+          <h3>Bots</h3>
+          <p>Results grouped by Bot ID (magic number): trade count, win rate, net PnL, profit factor, drawdown and each bot's share of used margin. Rebuilt from MT5 each time; nothing is saved.</p>
         </article>
         <article class="card">
           <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-sliders"/></svg></span>
@@ -183,8 +188,8 @@
         <p>Live figures need the companion expert advisor, <code>MT5RiskSync</code>, in your own MetaTrader 5 terminal. It only reads account data and writes it to a local pipe. It never sends orders.</p>
       </div>
       <ol class="steps">
-        <li><div><strong>Get it from Microsoft Store.</strong> Enceph CFD Guard and its companion expert advisor are distributed together, only through Microsoft Store. This website offers no downloads.</div></li>
-        <li><div><strong>Attach the expert advisor to a chart.</strong> Follow the in-app guide to add <code>MT5RiskSync</code> to MetaTrader 5, then drag it onto any chart and tick <em>Allow DLL imports</em> in its properties. It uses four standard functions from <code>kernel32.dll</code> only to write to the local pipe. Auto-trading is not required.</div></li>
+        <li><div><strong>Get it from Microsoft Store.</strong> Enceph CFD Guard includes everything it needs, including its read-only companion expert advisor, so MetaTrader 5 is the only other thing you need. This website offers no downloads.</div></li>
+        <li><div><strong>Add the expert advisor to MetaTrader 5.</strong> In the app click <em>Save EA file</em>, paste the saved file into MetaTrader's <em>Experts</em> folder (<em>Open Experts folder</em> opens it for you), refresh the Navigator, then drag <code>MT5RiskSync</code> onto any chart and tick <em>Allow DLL imports</em> in its properties. It uses four standard functions from <code>kernel32.dll</code> only to write to the local pipe. Auto-trading is not required.</div></li>
         <li><div><strong>Open Enceph CFD Guard.</strong> It finds the pipe by itself and shows <em>MT5 Connected</em>. No login, server or password is ever asked for.</div></li>
       </ol>
       <div class="notice">
@@ -236,6 +241,10 @@
         <details>
           <summary>Where can I get it?</summary>
           <div class="answer"><p>Only from Microsoft Store. Enceph CFD Guard, its companion expert advisor and its source code are not offered for download on this website.</p></div>
+        </details>
+        <details>
+          <summary>Do I need to install anything besides MetaTrader 5?</summary>
+          <div class="answer"><p>No. Enceph CFD Guard already includes everything else it needs, including the .NET runtime and the read-only companion expert advisor. You only add that expert advisor to MetaTrader once, from inside the app.</p></div>
         </details>
         <details>
           <summary>Does it need an internet connection?</summary>
